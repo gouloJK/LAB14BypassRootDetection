@@ -19,7 +19,7 @@
 
 ---
 
-## 🎯 PHASE 1: RECONNAISSANCE & FOOTPRINTING
+##  PHASE 1: RECONNAISSANCE & FOOTPRINTING
 
 ### Initial Probe with Staging Script
 
@@ -43,7 +43,7 @@ PS C:\Users\pc\Desktop\frida> frida -U -f owasp.mstg.uncrackable1 -l hello.js
 └─────────────────────────────────────────────────────────────┘
 ```
 
-## 🧠 Tactical Analysis - Phase 1
+##  Tactical Analysis - Phase 1
 
 What just happened under the hood? Let me break it down for you:
 
@@ -171,7 +171,7 @@ What does this magic command actually do? Objection bundles a comprehensive root
 | RootBeer library | Patch known detection methods |
 | SafetyNet | Basic attestation spoofing (limited) |
 
-## 📊 COMPARATIVE ANALYSIS: Frida vs Objection
+##  COMPARATIVE ANALYSIS: Frida vs Objection
 
 | Criteria | Frida (Manual Script) | Objection (Auto) |
 |---|---|---|
@@ -182,7 +182,7 @@ What does this magic command actually do? Objection bundles a comprehensive root
 | Stealth Level | Low (easily detected) | Medium |
 | Best For | Complex, custom protections | Quick wins, known patterns |
 
-## 🧩 TROUBLESHOOTING LOG - Omayma's Notes
+##  TROUBLESHOOTING LOG 
 
 ### Issue: Deprecation Warnings
 
@@ -201,7 +201,7 @@ Root cause: App detects Frida before Java.perform() executes
 Solution: Use -n (attach to already running process) instead of -f (spawn)
 ```
 
-## 🎓 KEY TAKEAWAYS FOR OMAYMA
+##  KEY TAKEAWAYS 
 
 ### ✅ What Worked
 
@@ -215,7 +215,7 @@ Solution: Use -n (attach to already running process) instead of -f (spawn)
 - Anti-Frida techniques - apps checking for frida-server port 27042, /data/local/tmp/frida-server, or frida process names
 - Integrity checks - APK signature verification, Dex checksums
 
-## 🔮 Advanced Techniques for Future Labs
+##  Advanced Techniques for Future Labs
 
 ```javascript
 // Native hook example (for .so libraries)
@@ -232,19 +232,8 @@ Interceptor.attach(fopen, {
 });
 ```
 
-## 📁 OPERATION FILES
 
-```text
-C:\Users\pc\Desktop\frida\
-│
-├── 📄 hello.js                 # [Phase 1] Connectivity test
-├── 📄 bypass_root_basic.js     # [Phase 2] Custom hooking payload
-├── 📸 1.png                    # Injection verification
-├── 📸 2.png                    # Hook activation log
-└── 📸 3.png                    # Objection shell session
-```
-
-## 🏁 AFTER-ACTION REVIEW
+##  AFTER-ACTION REVIEW
 
 | Phase | Status | Notes |
 |---|---|---|
